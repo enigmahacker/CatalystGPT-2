@@ -1,0 +1,138 @@
+# CatalystGPT-2 Enhanced Requirements
+# AI-Powered Research with Media Generation & Document Export
+
+# =============================================================================
+# CORE FRAMEWORK & UI
+# =============================================================================
+gradio>=5.42.0,<6.0.0
+requests>=2.31.0,<3.0.0
+urllib3>=2.0.0,<3.0.0
+certifi>=2023.0.0
+
+# =============================================================================
+# IMAGE PROCESSING & COMPUTER VISION
+# =============================================================================
+Pillow>=10.0.0,<11.0.0
+opencv-python>=4.8.0,<5.0.0
+numpy>=1.24.0,<2.0.0
+imageio>=2.31.0,<3.0.0
+scikit-image>=0.21.0,<1.0.0
+
+# =============================================================================
+# DATA VISUALIZATION & ANALYSIS
+# =============================================================================
+matplotlib>=3.7.0,<4.0.0
+seaborn>=0.12.0,<1.0.0
+scipy>=1.11.0,<2.0.0
+pandas>=2.0.0,<3.0.0
+
+# =============================================================================
+# DOCUMENT GENERATION & EXPORT
+# =============================================================================
+python-docx>=0.8.11,<1.0.0
+reportlab>=4.0.0,<5.0.0
+PyPDF2>=3.0.0,<4.0.0
+
+# =============================================================================
+# VIDEO PROCESSING & MEDIA
+# =============================================================================
+moviepy>=1.0.3,<2.0.0
+
+# =============================================================================
+# UTILITIES & HELPERS
+# =============================================================================
+python-dateutil>=2.8.0,<3.0.0
+pathlib>=1.0.1
+typing-extensions>=4.7.0,<5.0.0
+fonttools>=4.42.0,<5.0.0
+
+# =============================================================================
+# WEB SCRAPING & API ENHANCEMENTS (Optional but recommended)
+# =============================================================================
+beautifulsoup4>=4.12.0,<5.0.0
+lxml>=4.9.0,<5.0.0
+
+# =============================================================================
+# ASYNC OPERATIONS (For enhanced performance)
+# =============================================================================
+aiohttp>=3.8.0,<4.0.0
+
+# =============================================================================
+# PERPLEXITY API SPECIFIC (if needed)
+# =============================================================================
+# Add any Perplexity-specific packages here if they release an official SDK
+
+# =============================================================================
+# DEVELOPMENT DEPENDENCIES (Uncomment for development)
+# =============================================================================
+# pytest>=7.4.0,<8.0.0
+# black>=23.7.0,<24.0.0
+# flake8>=6.0.0,<7.0.0
+# mypy>=1.5.0,<2.0.0
+# pre-commit>=3.3.0,<4.0.0
+
+# =============================================================================
+# PLATFORM SPECIFIC ALTERNATIVES
+# =============================================================================
+# For Windows users who might have issues with opencv-python:
+# opencv-python-headless>=4.8.0,<5.0.0
+
+# For ARM-based systems (Apple Silicon, Raspberry Pi):
+# tensorflow-macos>=2.13.0,<3.0.0  # If using TensorFlow features
+# tensorflow-metal>=1.0.0,<2.0.0   # For Apple Silicon GPU acceleration
+
+# =============================================================================
+# OPTIONAL ENHANCEMENTS
+# =============================================================================
+# For enhanced text processing:
+# nltk>=3.8.0,<4.0.0
+# spacy>=3.6.0,<4.0.0
+
+# For better data handling:
+# pyarrow>=13.0.0,<14.0.0  # For better pandas performance
+# fastparquet>=2023.7.0,<2024.0.0  # For parquet file support
+
+# For cloud storage integration:
+# boto3>=1.28.0,<2.0.0     # AWS S3
+# google-cloud-storage>=2.10.0,<3.0.0  # Google Cloud Storage
+
+# For database connectivity:
+# sqlalchemy>=2.0.0,<3.0.0
+# psycopg2-binary>=2.9.0,<3.0.0  # PostgreSQL
+# pymongo>=4.4.0,<5.0.0           # MongoDB
+
+# =============================================================================
+# SECURITY & PERFORMANCE
+# =============================================================================
+# For enhanced security:
+# cryptography>=41.0.0,<42.0.0
+
+# For performance monitoring:
+# psutil>=5.9.0,<6.0.0
+
+# =============================================================================
+# INSTALLATION NOTES
+# =============================================================================
+# 
+# Basic installation:
+# pip install -r requirements.txt
+#
+# For development:
+# Uncomment the development dependencies section and run:
+# pip install -r requirements.txt
+#
+# For specific platforms:
+# - Windows: Consider using opencv-python-headless if opencv-python fails
+# - macOS (Apple Silicon): Consider tensorflow-macos for ML features
+# - Linux: Should work with all packages as-is
+#
+# Troubleshooting:
+# - If opencv-python fails to install, try: pip install opencv-python-headless
+# - If reportlab has font issues, ensure fonttools is installed
+# - For video processing issues, ensure ffmpeg is installed on your system
+#
+# System dependencies that may be required:
+# - ffmpeg (for video processing)
+# - ghostscript (for some PDF operations)
+# - System fonts (for text rendering in images)
+#
